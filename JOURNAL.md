@@ -14,7 +14,7 @@ Hii! This is my first journal entry. So today, I looked for the components I nee
 5. Measure of temperature, humidity, pressure and gas resistance --> BME680 environmental sensor
    ![KiCad screenshot](images/BME.png)
 7. It should store datas that have been measured --> MicroSD module
-   ![KiCad screenshot](images/images/Capture%20d%27%C3%A9cran%202026-12-09 074452.png)
+   ![KiCad screenshot](images/MS.png)
 9. This is not a mission but for voltage regulation --> LM2596 buck converter
     ![KiCad screenshot](images/LM.png)
 So I decided to first install Kicad and Onshape and designed PBCs symbole KiCade doesn't have.
