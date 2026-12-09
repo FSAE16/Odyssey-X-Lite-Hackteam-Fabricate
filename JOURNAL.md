@@ -11,7 +11,8 @@ Hii! This is my first journal entry. So today, I looked for the components I nee
 2. Measure of distances to obstacles --> HC-SR04 ultrasonic sensor
 3. Measure of temperature, humidity, pressure and gas resistance --> BME680 environmental sensor
 4. It should store datas that have been measured --> MicroSD module
-5. This is not a mission but for voltage regulation --> LM2596 buck converter
+5. ![MicroSD module](Capture d'écran 2026-12-09 074452.png)
+6. This is not a mission but for voltage regulation --> LM2596 buck converter
 So I decided to first install Kicad and Onshape and designed PBCs symbole KiCade doesn't have.
 KiCad already had a TB6612FNG motor driver so I directly implemented it and placed them on the schematic board.
 Next time, I'll start wiring the components between them.
