@@ -20,6 +20,7 @@ Hii! This is my first journal entry. So today, I looked for the components I nee
 So I decided to first install Kicad and Onshape and designed PBCs symbole KiCade doesn't have.
 KiCad already had a TB6612FNG motor driver so I directly implemented it and placed them on the schematic board.
 Next time, I'll start wiring the components between them.
+Total time spent: 1h 49min
 
 
 **Total time spent: 1H 49MIN**
