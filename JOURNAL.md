@@ -20,6 +20,8 @@ Hii! This is my first journal entry. So today, I first installed Kicad and Onsha
 KiCad already had a TB6612FNG motor driver so I directly implemented it and placed them on the schematic board.
 Next time, I'll start wiring the components between them.
 Total time spent: 1h 49min
-
-
 **Total time spent: 1H 49MIN**
+---
+## December 10, 2026: Wiring [Part 1]
+Today, I started to study the different components and how they should be wired. 
+I had some time to think about my BOM, and I'll do it after completely finishing. Ain't gonna lie, it's super hard to determine where each pins should be connected, so I reaserched on google the pinout diagram of each component.
