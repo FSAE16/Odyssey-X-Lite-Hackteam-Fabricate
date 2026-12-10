@@ -3,7 +3,7 @@ title: "ODYSSEY-X Lite"
 github: "https://github.com/FSAE16/Odyssey-X-Lite-Hackteam-Fabricate"
 description: "Odyssey-X Lite is a semi-autonomous planetary exploration rover designed to simulate exploration on Mars."
 created_at: "December 7, 2026"
-total_time: "in progress"
+total_time: "3h 33min 52s"
 ---
 ## December 9, 2026: First entry journal
 Hii! This is my first journal entry. So today, I first installed Kicad and Onshape. I looked for the components I needed for the Mars Rover. As I'm a beginner it's quite difficult to predict everything I'll need. So what I did was to write down all the missions of OD-XL (shortened name of Odyssey-X Lite) and for each mission, the main component I needed. Here is what I designed for now: 
@@ -23,5 +23,15 @@ Total time spent: 1h 49min
 **Total time spent: 1H 49MIN**
 ---
 ## December 10, 2026: Wiring [Part 1]
-Today, I started to study the different components and how they should be wired. 
-I had some time to think about my BOM, and I'll do it after completely finishing. Ain't gonna lie, it's super hard to determine where each pins should be connected, so I reaserched on google the pinout diagram of each component.
+I had some time to think about my BOM, and I'll do it after completely finishing. Today, I started to study the different components and how they should be wired. Ain't gonna lie, it's super hard to determine where each pins should be connected, so I researched on google the pinout diagram of each component.
+1. HC-SR04 pins
+   ![KiCad screenshot](images/HC-diag.png)
+2. BME680 pins
+   ![KiCad screenshot](images/BME-diag.png)
+3. MicroSD pins
+   ![KiCad screenshot](images/MS-diag.png)
+4. LM2596 pins
+   ![KiCad screenshot](images/LM-diag.png)
+I'm still not very sure that I'm doing everything right but I keep going. I'm first drawing everything on my notes for the wiring before doing it on KiCad.
+Total time spent : 1h 44min 52s
+**Total time spent: 1H 44MIN 52s**
