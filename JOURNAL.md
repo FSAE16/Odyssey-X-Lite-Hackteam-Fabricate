@@ -36,6 +36,7 @@ I had some time to think about my BOM, and I'll do it after completely finishing
 4. LM2596 pins
    
    ![KiCad screenshot](images/LM-diag.jpg)
+   
 I'm still not very sure that I'm doing everything right but I keep going. I'm first drawing everything on my notes for the wiring before doing it on KiCad.
 Total time spent : 1h 44min 52s
 **Total time spent: 1H 44MIN 52s**
