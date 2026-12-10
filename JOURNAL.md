@@ -18,7 +18,6 @@ Hii! This is my first journal entry. So today, I first installed Kicad and Onsha
 5. This is not a mission but for voltage regulation --> LM2596 buck converter
 ![KiCad screenshot](images/LM.png)
 KiCad already had a TB6612FNG motor driver so I directly implemented it and placed them on the schematic board.
-Next time, I'll start wiring the components between them.
 Total time spent: 1h 49min
 **Total time spent: 1H 49MIN**
 ---
@@ -27,12 +26,15 @@ I had some time to think about my BOM, and I'll do it after completely finishing
 1. HC-SR04 pins
    
    ![KiCad screenshot](images/HC-diag.jpg)
+   
 2. BME680 pins
    
    ![KiCad screenshot](images/BME-diag.jpg)
+   
 3. MicroSD pins
    
    ![KiCad screenshot](images/MS-diag.jpg)
+   
 4. LM2596 pins
    
    ![KiCad screenshot](images/LM-diag.jpg)
