@@ -2,3 +2,4 @@ Name,Quantity,Unit Price (USD),Line Total,Vendor,Link
 ESP32-WROOM32-DevKit V1 38 pins,1,10.00,10.00,DigiKey,https://www.digikey.com/en/products/detail/espressif-systems/ESP32-DEVKITC-32E/12091810
 HC-SR04 ultrasonic sensor,1,5.25,5.25,Digikey,https://www.digikey.com/en/products/detail/sparkfun-electronics/15569/10384560
 6V DC geared motors 400RPM,4,9.9,39.60,DigiKey,https://www.digikey.com/en/products/detail/dfrobot/FIT0564/9559242
+BME680,1,18.90,18.90,DigiKey,https://www.digikey.com/en/products/detail/dfrobot/SEN0248/8549504
