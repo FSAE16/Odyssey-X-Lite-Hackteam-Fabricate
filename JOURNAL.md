@@ -43,3 +43,9 @@ I had some time to think about my BOM, and I'll do it after completely finishing
    
 I'm still not very sure that I'm doing everything right but I keep going. I'm first drawing everything on my notes for the wiring before doing it on KiCad.
 **Total time spent: 1H 44MIN 52s**
+---
+## December 11, 2026: Wiring [Part 2]
+Today I did not have much time to work on OD-XL due to atrocious Physics homework (elastic and gravitational potential energy ȚxȚ). But I still managed to wire some components.
+![Samsungnote screenshot](images/Schematic.pdf)
+You might be asking why do I have 2 motor drivers...well I'm considering using two instead of one because it gives me independant control of the 4 wheels and that's way cooler....
+**Total time spent: 1H 25min 12s**
