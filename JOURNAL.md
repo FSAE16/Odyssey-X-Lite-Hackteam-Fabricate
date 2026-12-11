@@ -3,7 +3,7 @@ title: "ODYSSEY-X Lite"
 github: "https://github.com/FSAE16/Odyssey-X-Lite-Hackteam-Fabricate"
 description: "Odyssey-X Lite is a semi-autonomous planetary exploration rover designed to simulate exploration on Mars."
 created_at: "December 7, 2026"
-total_time: "3h 33min 52s"
+total_time: "4h 58min 52s"
 ---
 ## December 9, 2026: First entry journal
 Hii! This is my first journal entry. So today, I first installed Kicad and Onshape. I looked for the components I needed for the Mars Rover. As I'm a beginner it's quite difficult to predict everything I'll need. So what I did was to write down all the missions of OD-XL (shortened name of Odyssey-X Lite) and for each mission, the main component I needed. Here is what I designed for now: 
